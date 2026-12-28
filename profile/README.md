@@ -1,6 +1,6 @@
 **[TickListing](https://ticklisting.com) detects new crypto listings the moment an exchange announces them, and can trade them on your own exchange account without a VPS and without a bot of your own.**
 
-When Upbit, Binance or Robinhood announces a coin, a trading server that we rent, set up and run for you buys the coin's futures on your Binance, Bybit, OKX, Bitget or Hyperliquid account, by your rules for size, stop and take-profit. If you only want to hear of listings, that is free.
+When Upbit, Binance or Robinhood announces a coin, a trading server that we rent, set up and run for you buys the coin's futures on your Binance, Bybit, OKX, Bitget or Hyperliquid account, by your rules for size, stop and take-profit. The server is started after you pay, and your days count from the moment it runs. If you only want to hear of listings, that is free.
 
 | You want | Take | Price |
 |---|---|---|
